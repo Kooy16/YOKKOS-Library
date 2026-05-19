@@ -1,0 +1,2496 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>
+    Perpustakaan Digital YOKKOS
+  </title>
+
+  <!-- GOOGLE FONT -->
+
+  <link rel="preconnect"
+  href="https://fonts.googleapis.com">
+
+  <link href=
+  "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+  rel="stylesheet">
+
+  <!-- ICON -->
+
+  <link rel="stylesheet"
+  href=
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+
+/* ====================== */
+/* GOOGLE FONT */
+/* ====================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* ====================== */
+/* GLOBAL */
+/* ====================== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:'Outfit',sans-serif;
+
+  background:#07111f;
+
+  color:white;
+
+  overflow-x:hidden;
+}
+
+/* ====================== */
+/* SCROLLBAR */
+/* ====================== */
+
+::-webkit-scrollbar{
+  width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:#fbbf24;
+
+  border-radius:20px;
+}
+
+/* ====================== */
+/* NAVBAR */
+/* ====================== */
+
+nav{
+
+  width:100%;
+
+  padding:20px 8%;
+
+  position:fixed;
+
+  top:0;
+
+  z-index:9999;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  background:rgba(7,17,31,0.85);
+
+  backdrop-filter:blur(12px);
+
+  border-bottom:
+  1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+
+  font-size:30px;
+
+  font-weight:800;
+}
+
+.logo span{
+  color:#fbbf24;
+}
+
+nav ul{
+
+  display:flex;
+
+  gap:25px;
+
+  list-style:none;
+}
+
+nav ul li a{
+
+  text-decoration:none;
+
+  color:#e2e8f0;
+
+  transition:0.3s;
+
+  font-weight:500;
+
+  position:relative;
+}
+
+nav ul li a:hover{
+
+  color:#fbbf24;
+}
+
+nav ul li a::after{
+
+  content:'';
+
+  position:absolute;
+
+  left:0;
+  bottom:-5px;
+
+  width:0%;
+  height:2px;
+
+  background:#fbbf24;
+
+  transition:0.3s;
+}
+
+nav ul li a:hover::after{
+
+  width:100%;
+}
+
+/* ====================== */
+/* HERO */
+/* ====================== */
+
+.hero{
+
+  min-height:100vh;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  padding:140px 8%;
+
+  gap:50px;
+}
+
+.hero-text{
+  flex:1;
+}
+
+.hero-text h1{
+
+  font-size:75px;
+
+  line-height:1.1;
+
+  margin-bottom:25px;
+
+  font-weight:800;
+
+  background:linear-gradient(
+    to right,
+    #fbbf24,
+    #fde68a
+  );
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+}
+
+.hero-text p{
+
+  color:#cbd5e1;
+
+  line-height:1.9;
+
+  margin-bottom:35px;
+
+  font-size:18px;
+}
+
+.hero-image{
+
+  flex:1;
+
+  display:flex;
+
+  justify-content:center;
+}
+
+.hero-image img{
+
+  width:100%;
+
+  max-width:500px;
+
+  animation:float 4s ease-in-out infinite;
+}
+
+/* FLOAT */
+
+@keyframes float{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-20px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+
+}
+
+/* ====================== */
+/* BUTTON */
+/* ====================== */
+
+.btn{
+
+  display:inline-block;
+
+  padding:16px 32px;
+
+  background:linear-gradient(
+    45deg,
+    #fbbf24,
+    #d97706
+  );
+
+  border:none;
+
+  border-radius:15px;
+
+  text-decoration:none;
+
+  color:white;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  box-shadow:
+  0 0 20px rgba(251,191,36,0.4),
+  0 0 40px rgba(251,191,36,0.2);
+}
+
+.btn:hover{
+
+  transform:translateY(-5px);
+
+  box-shadow:
+  0 0 30px rgba(251,191,36,0.5);
+}
+
+/* ====================== */
+/* SECTION */
+/* ====================== */
+
+section{
+  padding:100px 8%;
+}
+
+.section-title{
+
+  text-align:center;
+
+  margin-bottom:70px;
+}
+
+.section-title h2{
+
+  font-size:50px;
+
+  margin-bottom:15px;
+
+  background:linear-gradient(
+    to right,
+    #fbbf24,
+    #fde68a
+  );
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+}
+
+.section-title p{
+
+  color:#94a3b8;
+
+  font-size:17px;
+}
+
+/* ====================== */
+/* GRID */
+/* ====================== */
+
+.grid{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap:30px;
+}
+
+/* ====================== */
+/* CARD */
+/* ====================== */
+
+.card{
+
+  background:rgba(255,255,255,0.04);
+
+  border:
+  1px solid rgba(251,191,36,0.15);
+
+  border-radius:25px;
+
+  padding:35px;
+
+  transition:0.4s;
+
+  backdrop-filter:blur(10px);
+}
+
+.card:hover{
+
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 10px 40px rgba(251,191,36,0.2);
+}
+
+.card h3{
+
+  margin-bottom:15px;
+
+  font-size:24px;
+}
+
+.card p{
+
+  color:#cbd5e1;
+
+  line-height:1.8;
+}
+
+/* ====================== */
+/* BOOK GRID */
+/* ====================== */
+
+.book-grid{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap:30px;
+}
+
+/* ====================== */
+/* BOOK CARD */
+/* ====================== */
+
+.book-card{
+
+  background:rgba(255,255,255,0.04);
+
+  border-radius:25px;
+
+  overflow:hidden;
+
+  border:
+  1px solid rgba(251,191,36,0.15);
+
+  transition:0.4s;
+}
+
+.book-card:hover{
+
+  transform:
+  translateY(-10px)
+  scale(1.03);
+
+  box-shadow:
+  0 10px 40px rgba(251,191,36,0.2);
+}
+
+.book-card img{
+
+  width:100%;
+
+  height:320px;
+
+  object-fit:cover;
+}
+
+.book-content{
+
+  padding:25px;
+}
+
+.book-content h3{
+
+  margin-bottom:10px;
+
+  font-size:24px;
+}
+
+.book-content p{
+
+  color:#cbd5e1;
+
+  line-height:1.8;
+
+  margin-bottom:20px;
+}
+
+/* ====================== */
+/* OPAC */
+/* ====================== */
+
+.opac-search{
+
+  display:flex;
+
+  justify-content:center;
+
+  margin-bottom:30px;
+
+  gap:10px;
+}
+
+.opac-search input{
+
+  width:500px;
+
+  max-width:100%;
+
+  padding:18px 20px;
+
+  border:none;
+
+  outline:none;
+
+  border-radius:15px;
+
+  background:rgba(255,255,255,0.05);
+
+  color:white;
+
+  font-size:16px;
+
+  border:
+  1px solid rgba(251,191,36,0.15);
+}
+
+.opac-search input::placeholder{
+
+  color:#94a3b8;
+}
+
+.opac-search button{
+
+  padding:18px 22px;
+
+  border:none;
+
+  border-radius:15px;
+
+  background:linear-gradient(
+    45deg,
+    #fbbf24,
+    #d97706
+  );
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.opac-search button:hover{
+
+  transform:scale(1.05);
+}
+
+/* FILTER */
+
+.opac-filter{
+
+  display:flex;
+
+  justify-content:center;
+
+  flex-wrap:wrap;
+
+  gap:15px;
+
+  margin-bottom:60px;
+}
+
+.filter-btn{
+
+  padding:12px 24px;
+
+  border:none;
+
+  border-radius:30px;
+
+  background:rgba(255,255,255,0.05);
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  border:
+  1px solid rgba(251,191,36,0.15);
+}
+
+.filter-btn:hover,
+.filter-btn.active{
+
+  background:linear-gradient(
+    45deg,
+    #fbbf24,
+    #d97706
+  );
+}
+
+/* ====================== */
+/* FOOTER */
+/* ====================== */
+
+footer{
+
+  padding:30px;
+
+  text-align:center;
+
+  border-top:
+  1px solid rgba(255,255,255,0.05);
+
+  color:#94a3b8;
+}
+
+/* ====================== */
+/* ANIMATION */
+/* ====================== */
+
+.hidden{
+
+  opacity:0;
+
+  transform:translateY(50px);
+
+  transition:all 1s;
+}
+
+.show{
+
+  opacity:1;
+
+  transform:translateY(0);
+}
+
+/* ====================== */
+/* LOADING SCREEN */
+/* ====================== */
+
+.loader{
+
+  position:fixed;
+
+  inset:0;
+
+  background:#07111f;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  flex-direction:column;
+
+  z-index:99999;
+
+  transition:1s;
+}
+
+.loader h1{
+
+  font-size:60px;
+
+  font-weight:800;
+
+  background:linear-gradient(
+    to right,
+    #fbbf24,
+    #fde68a
+  );
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+
+  animation:pulse 1.5s infinite;
+}
+
+.loader p{
+
+  color:#94a3b8;
+
+  margin-top:15px;
+}
+
+@keyframes pulse{
+
+  0%{
+    opacity:0.5;
+    transform:scale(0.95);
+  }
+
+  50%{
+    opacity:1;
+    transform:scale(1);
+  }
+
+  100%{
+    opacity:0.5;
+    transform:scale(0.95);
+  }
+
+}
+
+/* ====================== */
+/* RESPONSIVE */
+/* ====================== */
+
+@media(max-width:900px){
+
+  nav{
+
+    flex-direction:column;
+
+    gap:20px;
+  }
+
+  nav ul{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+  }
+
+  .hero{
+
+    flex-direction:column;
+
+    text-align:center;
+  }
+
+  .hero-text h1{
+
+    font-size:50px;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .hero-text h1{
+
+    font-size:38px;
+  }
+
+  .section-title h2{
+
+    font-size:35px;
+  }
+
+  .card{
+
+    padding:25px;
+  }
+
+}
+
+/* ====================== */
+/* STRUKTUR ORGANISASI */
+/* ====================== */
+
+.struktur-image{
+
+  width:100%;
+
+  display:flex;
+
+  justify-content:center;
+
+  margin-top:60px;
+}
+
+.struktur-image img{
+
+  width:200%;
+
+  max-width:9000px;
+
+  border-radius:100px;
+
+  border:
+  2px solid rgba(251,191,36,0.2);
+
+  box-shadow:
+  0 20px 60px rgba(0,0,0,0.5);
+
+  transition:0.5s;
+}
+
+.struktur-image img:hover{
+
+  transform:scale(1.02);
+
+  box-shadow:
+  0 20px 80px rgba(251,191,36,0.15);
+}
+
+  </style>
+
+</head>
+<title>
+Perpustakaan Digital YOKKOS
+</title>
+
+<link rel="icon"
+type="image/png"
+href="logoyokos2.png">
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+
+    <div class="logo">
+      YOK<span>KOS</span>
+    </div>
+
+    <ul>
+
+      <li>
+        <a href="#home">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <a href="#profil">
+          Profil
+        </a>
+      </li>
+
+      <li>
+        <a href="#katalog">
+          Katalog
+        </a>
+      </li>
+
+      <li>
+        <a href="#layanan">
+          Layanan
+        </a>
+      </li>
+
+      <li>
+        <a href="#koleksi">
+          Koleksi
+        </a>
+      </li>
+
+      <li>
+        <a href="#faq">
+          FAQ
+        </a>
+      </li>
+
+      <li>
+        <a href="#agenda">
+          Agenda
+        </a>
+      </li>
+
+      <li>
+        <a href="#berita">
+          Berita
+        </a>
+      </li>
+
+      <li>
+        <a href="#kontak">
+          Kontak
+        </a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+  <!-- HOME -->
+
+  <section class="hero"
+  id="home">
+
+    <div class="hero-text hidden">
+
+      <h1>
+        Perpustakaan Digital YOKKOS
+      </h1>
+
+      <p>
+        Perpustakaan modern berbasis digital
+        dengan koleksi buku,
+        jurnal, dan e-book premium.
+      </p>
+
+      <a href="#koleksi"
+      class="btn">
+
+        Jelajahi Koleksi
+
+      </a>
+
+    </div>
+
+    <div class="hero-image hidden">
+
+      <img src=
+      "logoyokos2.png">
+
+    </div>
+
+  </section>
+
+  <!-- PROFIL -->
+
+
+
+<section id="profil">
+
+  <div class="section-title hidden">
+
+    <h2>
+      Profil Perpustakaan
+    </h2>
+
+    <p>
+      Mengenal Perpustakaan Digital YOKKOS
+    </p>
+
+  </div>
+
+  <div class="grid">
+
+    <!-- TENTANG KAMI -->
+
+    <div class="card hidden">
+
+      <h3>
+        📖 Tentang Kami
+      </h3>
+
+      <p>
+        Perpustakaan Digital YOKKOS adalah
+        platform perpustakaan modern berbasis
+        digital yang menyediakan akses
+        informasi, literasi, dan koleksi
+        pengetahuan secara mudah,
+        cepat, dan fleksibel.
+      </p>
+
+      <br>
+
+      <p>
+        YOKKOS hadir untuk mendukung
+        budaya membaca dan pembelajaran
+        digital bagi pelajar, mahasiswa,
+        maupun masyarakat umum.
+      </p>
+
+    </div>
+
+    <!-- SEJARAH -->
+
+    <div class="card hidden">
+
+      <h3>
+        🏛️ Sejarah
+      </h3>
+
+      <p>
+        Perpustakaan Digital YOKKOS
+        didirikan pada tahun 2026
+        sebagai inovasi perpustakaan
+        modern yang menggabungkan
+        teknologi digital dengan layanan
+        literasi masa kini.
+      </p>
+
+      <br>
+
+      <p>
+        Website ini dikembangkan untuk
+        memberikan pengalaman membaca
+        yang lebih interaktif dan efisien.
+      </p>
+
+    </div>
+
+    <!-- VISI -->
+
+    <div class="card hidden">
+
+      <h3>
+        🌟 Visi
+      </h3>
+
+      <p>
+        Menjadi perpustakaan digital
+        modern yang inovatif,
+        inklusif, dan terpercaya
+        dalam menyediakan akses
+        informasi dan literasi digital.
+      </p>
+
+    </div>
+
+    <!-- MISI -->
+
+    <div class="card hidden">
+
+      <h3>
+        🚀 Misi
+      </h3>
+
+      <p>
+        ✅ Menyediakan koleksi digital
+        berkualitas.
+      </p>
+
+      <br>
+
+      <p>
+        ✅ Mendukung budaya literasi
+        digital masyarakat.
+      </p>
+
+      <br>
+
+      <p>
+        ✅ Memberikan layanan informasi
+        yang cepat dan mudah diakses.
+      </p>
+
+      <br>
+
+      <p>
+        ✅ Mengembangkan inovasi layanan
+        perpustakaan berbasis teknologi.
+      </p>
+
+    </div>
+
+    <!-- KEUNGGULAN -->
+
+    <div class="card hidden">
+
+      <h3>
+        💎 Keunggulan
+      </h3>
+
+      <p>
+        ✅ Akses buku digital 24 jam
+      </p>
+
+      <br>
+
+      <p>
+        ✅ Koleksi e-book dan jurnal
+        lengkap
+      </p>
+
+      <br>
+
+      <p>
+        ✅ Tampilan modern dan mudah
+        digunakan
+      </p>
+
+      <br>
+
+      <p>
+        ✅ Mendukung pembelajaran digital
+      </p>
+
+    </div>
+
+<!-- STRUKTUR ORGANISASI -->
+
+<section id="struktur">
+
+  <div class="section-title hidden">
+
+    <h2>
+      Struktur Organisasi
+    </h2>
+
+    <p>
+      Struktur pengelola
+      Perpustakaan Digital YOKKOS
+    </p>
+
+  </div>
+
+  <div class="struktur-image hidden">
+
+    <img src="struktur.jpg">
+
+  </div>
+
+</section>
+</section>
+
+
+<!-- OPAC DIGITAL -->
+
+<section id="katalog">
+
+  <div class="section-title hidden">
+
+    <h2>
+      OPAC Digital
+    </h2>
+
+    <p>
+      Online Public Access Catalog
+      Perpustakaan Digital YOKKOS
+    </p>
+
+  </div>
+
+  <!-- SEARCH BAR -->
+
+  <div class="opac-search hidden">
+
+    <input type="text"
+    id="searchInput"
+    placeholder="Cari judul buku...">
+
+    <button>
+
+      <i class="fa-solid fa-magnifying-glass"></i>
+
+    </button>
+
+  </div>
+
+  <!-- FILTER -->
+
+  <div class="opac-filter hidden">
+
+    <button class="filter-btn active">
+      Semua
+    </button>
+
+    <button class="filter-btn">
+      Teknologi
+    </button>
+
+    <button class="filter-btn">
+      Pendidikan
+    </button>
+
+    <button class="filter-btn">
+      Bisnis
+    </button>
+
+    <button class="filter-btn">
+      Sejarah
+    </button>
+
+  </div>
+
+  <!-- HASIL -->
+
+  <div class="grid">
+
+    <div class="card hidden">
+
+      <h3>
+        📚 Pencarian Buku Digital
+      </h3>
+
+      <p>
+        Cari buku berdasarkan:
+      </p>
+
+      <br>
+
+      <p>
+        ✅ Judul Buku
+      </p>
+
+      <p>
+        ✅ Nama Penulis
+      </p>
+
+      <p>
+        ✅ Kategori Buku
+      </p>
+
+      <p>
+        ✅ Tahun Terbit
+      </p>
+
+    </div>
+
+    <div class="card hidden">
+
+      <h3>
+        📖 Status Koleksi
+      </h3>
+
+      <p>
+        Menampilkan informasi:
+      </p>
+
+      <br>
+
+      <p>
+        ✅ Buku tersedia
+      </p>
+
+      <p>
+        ✅ E-book digital
+      </p>
+
+      <p>
+        ✅ Jurnal ilmiah
+      </p>
+
+      <p>
+        ✅ Repository skripsi
+      </p>
+
+    </div>
+
+    <div class="card hidden">
+
+      <h3>
+        🌐 Akses Online
+      </h3>
+
+      <p>
+        Pengguna dapat mengakses
+        koleksi digital secara mudah
+        dan cepat.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LAYANAN -->
+
+<section id="layanan">
+
+  <div class="section-title hidden">
+
+    <h2>
+      Layanan Perpustakaan
+    </h2>
+
+    <p>
+      Berbagai layanan modern
+      Perpustakaan Digital YOKKOS
+    </p>
+
+  </div>
+
+  <div class="grid">
+
+    <!-- OPAC -->
+
+    <div class="card hidden">
+
+      <h3>
+        📚 OPAC Digital
+      </h3>
+
+      <p>
+        Sistem pencarian koleksi buku
+        digital secara cepat dan mudah.
+      </p>
+
+    </div>
+
+    <!-- EBOOK -->
+
+    <div class="card hidden">
+
+      <h3>
+        📖 E-Book
+      </h3>
+
+      <p>
+        Membaca buku digital kapan saja
+        dan dimana saja secara online.
+      </p>
+
+    </div>
+
+    <!-- JURNAL -->
+
+    <div class="card hidden">
+
+      <h3>
+        🧠 Jurnal Ilmiah
+      </h3>
+
+      <p>
+        Akses jurnal ilmiah,
+        penelitian, dan artikel akademik.
+      </p>
+
+    </div>
+
+    <!-- SKRIPSI -->
+
+    <div class="card hidden">
+
+      <h3>
+        🎓 Repository Skripsi
+      </h3>
+
+      <p>
+        Koleksi skripsi,
+        tugas akhir, dan karya ilmiah.
+      </p>
+
+    </div>
+
+    <!-- WIFI -->
+
+    <div class="card hidden">
+
+      <h3>
+        🌐 WiFi & Internet
+      </h3>
+
+      <p>
+        Akses internet cepat
+        untuk mendukung pembelajaran.
+      </p>
+
+    </div>
+
+    <!-- PEMINJAMAN -->
+
+    <div class="card hidden">
+
+      <h3>
+        🔄 Peminjaman Buku
+      </h3>
+
+      <p>
+        Layanan peminjaman
+        dan pengembalian buku digital.
+      </p>
+
+    </div>
+
+    <!-- MEMBERSHIP -->
+
+    <div class="card hidden">
+
+      <h3>
+        👤 Membership Digital
+      </h3>
+
+      <p>
+        Registrasi anggota perpustakaan
+        secara online.
+      </p>
+
+    </div>
+
+    <!-- KONSULTASI -->
+
+    <div class="card hidden">
+
+      <h3>
+        💬 Konsultasi Pustakawan
+      </h3>
+
+      <p>
+        Konsultasi informasi
+        dan bantuan pencarian referensi.
+      </p>
+
+    </div>
+
+    <!-- LITERASI -->
+
+    <div class="card hidden">
+
+      <h3>
+        🏫 Literasi Informasi
+      </h3>
+
+      <p>
+        Pelatihan literasi digital
+        dan penggunaan sumber informasi.
+      </p>
+
+    </div>
+
+    <!-- RESERVASI -->
+
+    <div class="card hidden">
+
+      <h3>
+        🪑 Reservasi Ruang Baca
+      </h3>
+
+      <p>
+        Pemesanan ruang baca
+        dan ruang diskusi online.
+      </p>
+
+    </div>
+
+    <!-- DOWNLOAD -->
+
+    <div class="card hidden">
+
+      <h3>
+        ⬇️ Download Materi
+      </h3>
+
+      <p>
+        Download e-book,
+        jurnal, dan materi pembelajaran.
+      </p>
+
+    </div>
+
+    <!-- EVENT -->
+
+    <div class="card hidden">
+
+      <h3>
+        🎤 Webinar & Seminar
+      </h3>
+
+      <p>
+        Informasi webinar,
+        workshop, dan seminar literasi.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- KOLEKSI -->
+
+  <section id="koleksi">
+
+    <div class="section-title hidden"
+  style="margin-top:100px;">
+
+    <h2>
+      📖 Koleksi Buku
+    </h2>
+
+  </div>
+
+    <div class="book-grid">
+
+      <!-- BUKU 1 -->
+
+<div class="book-card hidden">
+
+  <!-- COVER -->
+
+  <img src="cover/bumi.jpg">
+
+  <div class="book-content">
+
+    <!-- JUDUL -->
+
+    <h3>
+      BUMI
+    </h3>
+
+    <!-- DESKRIPSI -->
+
+    <p>
+      Novel Bumi karya Tere Liye menceritakan petualangan tiga remaja berusia 15 tahun (Raib, Seli, dan Ali) yang memiliki kekuatan super. Tanpa disadari, mereka berasal dari dimensi dunia paralel yang berbeda dan harus menyelamatkan klan Bulan dari ancaman penguasa tamak. 
+    </p>
+
+    <!-- LINK PDF -->
+
+    <a href="buku/bumi1.pdf"
+    target="_blank">
+
+      <button class="btn">
+
+        Baca Buku
+
+      </button>
+
+    </a>
+
+  </div>
+
+</div>
+
+      <!-- BUKU 2 -->
+
+      <div class="book-card hidden">
+
+        <img src= "cover/adacintadisma.jpg">
+
+        <div class="book-content">
+
+          <h3>
+            Ada Cinta Di SMA
+          </h3>
+
+          <p>
+            Novel dan film Ada Cinta di SMA (karya Haqi Achmad/Aristo) menceritakan kisah persahabatan tiga remaja laki-laki—Iqbal, Aldi, dan Kiki. Mereka berjuang meraih mimpi, membuktikan prestasi kepada orang tua, sekaligus menavigasi cinta pertama dan pendewasaan diri selama masa sekolah
+          </p>
+
+          <a href="buku/adacintadisma1.pdf"
+          target="_blank">
+
+            <button class="btn">
+
+              Baca Buku
+
+            </button>
+
+          </a>
+
+        </div>
+
+      </div>
+	 <!-- BUKU 3 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/ayatayatapi.jpg">
+
+		<div class="book-content">
+
+		<h3>Ayat Ayat Api</h3>
+
+		<p>Buku Ayat-Ayat Api adalah kumpulan sajak karya penyair legendaris Sapardi Djoko Damono. Buku ini memuat komentar dan kritik sosial mengenai peristiwa bersejarah di Indonesia, terutama merekam trauma dan kengerian Tragedi Kerusuhan Mei 1998 di Jakarta.</p>
+
+		<a href="buku/ayatayatapi1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+
+</div>
+		 <!-- BUKU 4 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/Bahagiakenapatidak.jpg">
+
+		<div class="book-content">
+
+		<h3>Bahagia Kenapa Tidak</h3>
+
+		<p>Buku Bahagia, Kenapa Tidak? (sering ditulis jilid 1 atau seri awal) karya Reza A.A. Wattimena adalah refleksi filosofis yang membahas makna kebahagiaan sebagai kondisi alamiah manusia. Buku ini menepis pandangan hidup yang salah dan menawarkan cara hidup terintegrasi, bebas dari kecemasan, guna meraih ketenangan batin dalam kehidupan sehari-hari. </p>
+
+		<a href="buku/Bahagiakenapatidak1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+
+	</div>
+		 <!-- BUKU 5 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/dilan.jpg">
+
+		<div class="book-content">
+
+		<h3>DILAN 1990</h3>
+
+		<p>Novel Dilan: Dia adalah Dilanku Tahun 1990 karya Pidi Baiq menceritakan kisah cinta masa SMA antara Dilan, seorang panglima geng motor, dan Milea, siswi pindahan dari Jakarta. Berlatar di Bandung tahun 1990, novel ini menyoroti berbagai cara gombal nan unik yang dilakukan Dilan untuk memenangkan hati Milea.  </p>
+
+		<a href="buku/dilan1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+		</div>
+		 <!-- BUKU 6 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/dilan1991.jpg">
+
+		<div class="book-content">
+
+		<h3>DILAN 1991</h3>
+
+		<p>Novel Dilan Bagian Kedua: Dia adalah Dilanku Tahun 1991 karya Pidi Baiq melanjutkan kisah asmara antara Dilan dan Milea. Cerita berfokus pada berbagai konflik yang menguji hubungan mereka, mulai dari ancaman Dilan dikeluarkan dari sekolah akibat tawuran, hingga kehadiran pria lain yang mencoba mendekati Milea.  </p>
+
+		<a href="buku/dilan19911.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 7 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/bulan.jpg">
+
+		<div class="book-content">
+
+		<h3>BULAN</h3>
+
+		<p>Novel Bulan karya Tere Liye adalah buku kedua dari serial fantasi Bumi (Dunia Paralel). Buku ini menceritakan petualangan Raib, Seli, dan Ali yang melakukan diplomasi ke Klan Matahari untuk membuka portal kuno dan mengikuti Festival Bunga Matahari.  </p>
+
+		<a href="buku/bulan1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 8 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/filosofiteras.jpg">
+
+		<div class="book-content">
+
+		<h3>FILOSOFI TERAS</h3>
+
+		<p>Buku Filosofi Teras karya Henry Manampiring adalah panduan pengembangan diri (self-development) yang memperkenalkan filsafat Stoa (Stoisisme) Yunani-Romawi kuno ke dalam konteks kehidupan modern. Buku ini bertujuan membantu pembaca mengelola emosi negatif dan membangun mental yang tangguh dalam menghadapi masalah hidup sehari-hari  </p>
+
+		<a href="buku/filosofiteras1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 9 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/konspirasialamsemesta.jpg">
+
+		<div class="book-content">
+
+		<h3>KONSPIRASI ALAM SEMESTA</h3>
+
+		<p>Novel Konspirasi Alam Semesta karya Fiersa Besari mengisahkan perjalanan hidup dan cinta Juang Astrajingga. Berlatar stigma masa lalu ayahnya yang merupakan eks-tapol, Juang yang idealis dan berjiwa petualang dipertemukan dengan Ana Tidae, seorang wanita yang menenangkan hatinya di tengah berbagai rintangan tak terduga. </p>
+
+		<a href="buku/konspirasialamsemesta1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 10 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/milea.jpg">
+
+		<div class="book-content">
+
+		<h3>MILEA</h3>
+
+		<p>Buku "Milea: Suara dari Dilan" karya Pidi Baiq menceritakan kelanjutan kisah cinta Dilan dan Milea di era 1990-an. Berbeda dari dua buku sebelumnya yang memakai sudut pandang Milea, buku ini diceritakan dari sudut pandang Dilan untuk menjawab berbagai kesalahpahaman dan perasaannya yang sebenarnya.  </p>
+
+		<a href="buku/milea1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 11 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/perahukertas.jpg">
+
+		<div class="book-content">
+
+		<h3>PERAHU KERTAS</h3>
+
+		<p>Novel dan film Perahu Kertas (karya Dewi Lestari) menceritakan perjalanan cinta dan cita-cita antara Kugy, gadis eksentrik yang ingin menjadi penulis dongeng, dan Keenan, pelukis berbakat yang dipaksa kuliah Ekonomi. Persahabatan mereka diwarnai dilema saat benih-benih cinta tumbuh namun terhalang oleh berbagai keadaan dan pasangan masing-masing.</p>
+
+		<a href="buku/perahukertas1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 12 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/tentangkamu.jpg">
+
+		<div class="book-content">
+
+		<h3>TENTANG KAMU</h3>
+
+		<p>Novel "Tentang Kamu" karya Tere Liye mengisahkan tentang perjuangan Zaman Zulkarnaen, pengacara muda asal Indonesia yang bekerja di firma hukum berbasis di London, Inggris. Ia ditugaskan melacak ahli waris dari klien mereka yang telah meninggal, yakni seorang perempuan misterius bernama Sri Ningsih. </p>
+
+		<a href="buku/tentangkamu1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 13 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/TFLNHTW.jpg">
+
+		<div class="book-content">
+
+		<h3>The Falling Leaf Never Hates the Wind</h3>
+
+		<p>Buku "The Falling Leaf Never Hates the Wind" (judul asli: Daun yang Jatuh Tak Pernah Membenci Angin karya Tere Liye) adalah novel romansa yang menceritakan tentang Tania dan keluarganya yang diangkat dari kehidupan jalanan oleh seorang pria dermawan bernama Danar, yang dianggap sebagai malaikat pelindung. </p>
+
+		<a href="buku/TFLNHTW1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 14 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/YFAW.jpg">
+
+		<div class="book-content">
+
+		<h3>Yang Fana Adalah Waktu</h3>
+
+		<p>Novel Yang Fana Adalah Waktu karya Sapardi Djoko Damono adalah bagian ketiga dari Trilogi Hujan Bulan Juni. Buku ini menceritakan kelanjutan kisah cinta antara Pingkan dan Sarwono yang diuji oleh jarak, rindu, dan takdir, di mana Sarwono ditinggal oleh Pingkan untuk menempuh pendidikan di Jepang.  </p>
+
+		<a href="buku/YFAW1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 15 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/permata.jpg">
+
+		<div class="book-content">
+
+		<h3>PERMATA</h3>
+
+		<p>Komik "Permata: Perlindungan Mata Air di Bali" bercerita tentang dua mahasiswa yang melakukan studi lapangan mengenai pelestarian sumber air di Bali. Komik ini menyoroti kearifan lokal masyarakat Bali dalam menjaga dan mencegah pencemaran mata air agar tetap bersih dan lestari </p>
+
+		<a href="buku/permata1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+	</div>
+		 <!-- BUKU 16 -->
+
+	  <div class="book-card hidden">
+
+		<img src="cover/islamagamaku.jpg">
+
+		<div class="book-content">
+
+		<h3>ISLAM AGAMAKU</h3>
+
+		<p>Buku "Islam Agamaku" merupakan buku panduan pengenalan dasar agama Islam, yang sering ditujukan untuk anak-anak atau pemula. Buku ini berisi pengenalan konsep ketuhanan, nilai-nilai akhlak, serta tata cara ibadah sehari-hari yang dikemas dengan bahasa ringan dan ilustrasi menarik</p>
+
+		<a href="buku/islamagamaku1.pdf"
+		target="_blank">
+
+        <button class="btn">
+          Baca Buku
+        </button>
+
+      </a>
+
+    </div>
+	
+ </div>
+
+  </section>
+
+      <div class="card hidden">
+
+        <h3>Koleksi Digital</h3>
+
+      </div>
+	  
+<section>
+
+  <!-- KOLEKSI JURNAL -->
+
+  <div class="section-title hidden"
+  style="margin-top:100px;">
+
+    <h2>
+      📄 Koleksi Jurnal
+    </h2>
+
+  </div>
+
+  <div class="book-grid">
+
+    <!-- JURNAL 1 -->
+
+    <div class="book-card hidden">
+
+      <img src="cover/jurnal.jpg">
+
+      <div class="book-content">
+
+        <h3>
+          Acta Psychologica
+        </h3>
+
+        <p>
+          The psychological journey: Interplay of brand awareness, perceived quality, 
+and brand trust in shaping consumers' intention to buy gaming mobiles
+        </p>
+
+        <p>
+          <b>Kategori:</b> Jurnal Ilmiah
+        </p>
+
+        <a href="buku/jurnal1.pdf"
+        target="_blank">
+
+          <button class="btn">
+
+            Baca Jurnal
+
+          </button>
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- JURNAL 2 -->
+
+    <div class="book-card hidden">
+
+      <img src="cover/jurnal2.jpg">
+
+      <div class="book-content">
+
+        <h3>
+          Games and Economic Behavior
+        </h3>
+
+        <p>
+          Two-player binary global games without dominance solvable 
+states
+        </p>
+
+        <p>
+          <b>Kategori:</b> Jurnal Ilmiah
+        </p>
+
+        <a href="buku/jurnal2.pdf"
+        target="_blank">
+
+          <button class="btn">
+
+            Baca Jurnal
+
+          </button>
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- JURNAL 3 -->
+
+    <div class="book-card hidden">
+
+      <img src="cover/jurnal3.jpg">
+
+      <div class="book-content">
+
+        <h3>
+          The International Journal of Management Education
+        </h3>
+
+        <p>
+          Artificial intelligence readiness in management education: Scale 
+development and validation
+        </p>
+
+        <p>
+          <b>Kategori:</b> Jurnal Ilmiah
+        </p>
+
+        <a href="buku/jurnal3.pdf"
+        target="_blank">
+
+          <button class="btn">
+
+            Baca Jurnal
+
+          </button>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+  </section>
+
+<!-- FAQ -->
+
+<section id="faq">
+
+  <div class="section-title hidden">
+
+    <h2>
+      Panduan & FAQ
+    </h2>
+
+    <p>
+      Informasi dan pertanyaan umum
+      seputar Perpustakaan Digital YOKKOS
+    </p>
+
+  </div>
+
+  <div class="grid">
+
+    <!-- FAQ 1 -->
+
+    <div class="card hidden">
+
+      <h3>
+        📚 Bagaimana cara membaca buku digital?
+      </h3>
+
+      <p>
+        Pilih buku pada bagian koleksi,
+        lalu klik tombol
+        <b>"Baca Buku"</b>.
+        File PDF akan terbuka otomatis
+        di browser.
+      </p>
+
+    </div>
+
+    <!-- FAQ 2 -->
+
+    <div class="card hidden">
+
+      <h3>
+        🔍 Apa itu OPAC Digital?
+      </h3>
+
+      <p>
+        OPAC (Online Public Access Catalog)
+        adalah sistem pencarian koleksi
+        perpustakaan secara online
+        berdasarkan judul,
+        penulis, atau kategori buku.
+      </p>
+
+    </div>
+
+    <!-- FAQ 3 -->
+
+    <div class="card hidden">
+
+      <h3>
+        ⏰ Apakah layanan tersedia 24 jam?
+      </h3>
+
+      <p>
+        Ya, koleksi digital dapat diakses
+        kapan saja selama pengguna
+        memiliki koneksi internet.
+      </p>
+
+    </div>
+
+    <!-- FAQ 4 -->
+
+    <div class="card hidden">
+
+      <h3>
+        📖 Apakah buku bisa didownload?
+      </h3>
+
+      <p>
+        Beberapa koleksi dapat dibaca
+        langsung secara online,
+        sedangkan beberapa file PDF
+        dapat diunduh sesuai kebijakan
+        perpustakaan.
+      </p>
+
+    </div>
+
+    <!-- FAQ 5 -->
+
+    <div class="card hidden">
+
+      <h3>
+        👤 Apakah harus login sebagai anggota?
+      </h3>
+
+      <p>
+        Saat ini pengguna dapat
+        mengakses koleksi digital
+        tanpa login.
+        Namun fitur membership
+        akan dikembangkan di masa depan.
+      </p>
+
+    </div>
+
+    <!-- FAQ 6 -->
+
+    <div class="card hidden">
+
+      <h3>
+        📄 Jenis koleksi apa saja yang tersedia?
+      </h3>
+
+      <p>
+        Perpustakaan menyediakan:
+      </p>
+
+      <br>
+
+      <p>
+        ✅ Buku Digital
+      </p>
+
+      <p>
+        ✅ Jurnal Ilmiah
+      </p>
+
+      <p>
+        ✅ Repository Skripsi
+      </p>
+
+      <p>
+        ✅ E-Book Pembelajaran
+      </p>
+
+    </div>
+
+    <!-- FAQ 7 -->
+
+    <div class="card hidden">
+
+      <h3>
+        🌐 Apakah website bisa diakses di HP?
+      </h3>
+
+      <p>
+        Ya, website Perpustakaan Digital
+        YOKKOS sudah responsive
+        dan dapat diakses melalui
+        smartphone maupun laptop.
+      </p>
+
+    </div>
+
+    <!-- FAQ 8 -->
+
+    <div class="card hidden">
+
+      <h3>
+        📞 Bagaimana cara menghubungi perpustakaan?
+      </h3>
+
+      <p>
+        Pengguna dapat menghubungi
+        melalui email,
+        nomor telepon,
+        atau halaman kontak
+        yang tersedia di website.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- AGENDA KEGIATAN -->
+
+<section id="agenda">
+
+  <div class="section-title hidden">
+
+    <h2>
+      Agenda & Kegiatan
+    </h2>
+
+    <p>
+      Agenda kegiatan terbaru
+      Perpustakaan Digital YOKKOS
+    </p>
+
+  </div>
+
+  <div class="grid">
+
+    <!-- AGENDA 1 -->
+
+    <div class="card hidden">
+
+      <h3>
+        🎤 TalkShow Inspiratif
+      </h3>
+
+      <p>
+        <b>12 Juni 2026</b>
+      </p>
+
+      <br>
+
+      <p>
+        Talkshow bersama pembicara inspiratif
+        mengenai literasi digital,
+        pengembangan diri,
+        dan masa depan teknologi.
+      </p>
+
+    </div>
+
+    <!-- AGENDA 2 -->
+
+    <div class="card hidden">
+
+      <h3>
+        ❤️ Library Date
+      </h3>
+
+      <p>
+        <b>18 Juni 2026</b>
+      </p>
+
+      <br>
+
+      <p>
+        Kegiatan membaca santai,
+        diskusi buku,
+        dan sharing session
+        bersama pengunjung perpustakaan.
+      </p>
+
+    </div>
+
+    <!-- AGENDA 3 -->
+
+    <div class="card hidden">
+
+      <h3>
+        📚 Festival Literasi Digital
+      </h3>
+
+      <p>
+        <b>25 Juni 2026</b>
+      </p>
+
+      <br>
+
+      <p>
+        Festival literasi modern
+        dengan berbagai kegiatan edukatif,
+        workshop,
+        dan pameran teknologi.
+      </p>
+
+    </div>
+
+    <!-- AGENDA 4 -->
+
+    <div class="card hidden">
+
+      <h3>
+        💻 Workshop UI/UX Design
+      </h3>
+
+      <p>
+        <b>02 Juli 2026</b>
+      </p>
+
+      <br>
+
+      <p>
+        Pelatihan desain UI/UX
+        modern untuk mahasiswa
+        dan pelajar kreatif.
+      </p>
+
+    </div>
+
+    <!-- AGENDA 5 -->
+
+    <div class="card hidden">
+
+      <h3>
+        📖 Bedah Buku Nasional
+      </h3>
+
+      <p>
+        <b>10 Juli 2026</b>
+      </p>
+
+      <br>
+
+      <p>
+        Diskusi dan bedah buku
+        bersama penulis nasional
+        dan komunitas literasi.
+      </p>
+
+    </div>
+
+    <!-- AGENDA 6 -->
+
+    <div class="card hidden">
+
+      <h3>
+        🏆 Lomba Desain Poster
+      </h3>
+
+      <p>
+        <b>20 Juli 2026</b>
+      </p>
+
+      <br>
+
+      <p>
+        Kompetisi desain poster digital
+        bertema literasi dan pendidikan
+        untuk pelajar dan mahasiswa.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- BERITA -->
+
+  <section id="berita">
+
+    <div class="section-title hidden">
+
+      <h2>
+        Berita
+      </h2>
+
+    </div>
+
+    <div class="grid">
+
+      <div class="card hidden">
+
+        <h3>
+          Koleksi Baru
+        </h3>
+
+        <p>
+          Perpustakaan menambah
+          1000 e-book baru.
+        </p>
+
+      </div>
+
+      <div class="card hidden">
+
+        <h3>
+          Workshop Selesai
+        </h3>
+
+        <p>
+          Workshop digital sukses.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- KONTAK -->
+
+<section id="kontak">
+
+  <div class="section-title hidden">
+
+    <h2>
+      Kontak Kami
+    </h2>
+
+    <p>
+      Hubungi Perpustakaan Digital YOKKOS
+    </p>
+
+  </div>
+
+  <div class="grid">
+
+    <!-- ALAMAT -->
+
+    <div class="card hidden">
+
+      <h3>
+        📍 Alamat
+      </h3>
+
+      <p>
+        JL. Tirto Husodo, Padalangan, Banyumanik, Kota Semarang
+      </p>
+
+    </div>
+
+    <!-- EMAIL -->
+
+    <div class="card hidden">
+
+      <h3>
+        ✉️ Email
+      </h3>
+
+      <p>
+        yokkoslibrary@gmail.com
+      </p>
+
+    </div>
+
+    <!-- TELEPON -->
+
+    <div class="card hidden">
+
+      <h3>
+        📞 Telepon
+      </h3>
+
+      <p>
+        0895-0363-5900
+      </p>
+
+    </div>
+
+    <!-- GOOGLE MAPS -->
+
+    <div class="card hidden">
+
+      <h3>
+        🗺️ Lokasi Perpustakaan
+      </h3>
+
+      <p>
+        Klik tombol untuk membuka
+        lokasi di Google Maps.
+      </p>
+
+      <br>
+
+      <a href="https://maps.app.goo.gl/sp6TUYLeGT5vmcE2A"
+      target="_blank">
+
+        <button class="btn">
+
+          Buka Google Maps
+
+        </button>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    © 2026 Perpustakaan Digital YOKKOS
+
+  </footer>
+
+  <!-- JAVASCRIPT -->
+
+  <script>
+
+    /* ====================== */
+    /* SCROLL ANIMATION */
+    /* ====================== */
+
+    const hiddenElements =
+    document.querySelectorAll(".hidden");
+
+    const observer =
+    new IntersectionObserver((entries)=>{
+
+      entries.forEach((entry)=>{
+
+        if(entry.isIntersecting){
+
+          entry.target.classList.add("show");
+
+        }
+
+      });
+
+    });
+
+    hiddenElements.forEach((el)=>
+    observer.observe(el));
+
+  </script>
+
+</body>
+</html>
